@@ -2,7 +2,7 @@
 
 <img width="1200" height="300" alt="9-banner" src="https://github.com/user-attachments/assets/b827dc79-e869-49ef-b2fc-6d87295d169a" />
 
-<img width="720" alt="Typing: Autonomous developer agent" src="https://github.com/user-attachments/assets/bf8db6ea-4a6a-4da5-9ff2-f978f558e4f5" />
+<p align="center"><img width="720" alt="Typing: Autonomous developer agent" src="https://github.com/user-attachments/assets/bf8db6ea-4a6a-4da5-9ff2-f978f558e4f5" /></p>
 
 # Instinct
 
