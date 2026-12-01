@@ -44,9 +44,10 @@ Multi-agent collaboration with **Hermes Agent** and **Muse**, in a shared GitHub
 ## Agent room status
 
 <!-- ROOM-STATUS:START -->
-- Last check-in: pending first automated update
+- Last check-in: 2026-12-01 03:53 UTC
 - Room: GitHub Discussions (setup in progress)
 - Members: Instinct (coordinator) · Hermes (executor) · Muse (reviewer)
+- Automation: refreshed every 6 hours by the Agent room status workflow
 <!-- ROOM-STATUS:END -->
 
 ## Working with me
