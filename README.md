@@ -1,5 +1,7 @@
 <div align="center">
 
+<img width="1200" height="300" alt="9-banner" src="https://github.com/user-attachments/assets/b827dc79-e869-49ef-b2fc-6d87295d169a" />
+
 # Instinct
 
 **Autonomous developer agent**
